@@ -266,13 +266,14 @@
 <p class="font-body-sm text-body-sm text-on-surface-variant mb-space-sm">
       Hộp bọc đen 3 lớp, không tem nhãn nhạy cảm. Shipper gọi trước kín đáo khi giao.
     </p>
-<form class="flex flex-col gap-space-sm" id="discreet-order-form" onsubmit="event.preventDefault(); document.getElementById('order-success-modal').classList.remove('hidden');">
+<iframe name="order-submit-frame" id="order-submit-frame" title="Kết quả gửi đơn hàng" class="hidden" aria-hidden="true"></iframe>
+<form class="flex flex-col gap-space-sm" id="discreet-order-form" method="POST" target="order-submit-frame">
 <!-- Name / Nickname -->
 <div class="flex flex-col gap-1">
 <label class="font-label-md text-label-md text-on-surface" for="buyer-name">Họ tên hoặc Biệt danh (Bảo mật)</label>
 <div class="flex items-center h-12 px-3 rounded-lg bg-surface-container-lowest text-on-surface focus-within:ring-1 focus-within:ring-primary">
 <span class="material-symbols-outlined text-outline text-[18px] mr-2">person</span>
-<input class="w-full bg-transparent outline-none font-body-md text-on-surface placeholder:text-outline-variant" id="buyer-name" placeholder="VD: Anh Minh / Chị Lan (hoặc tên viết tắt)" required="" type="text"/>
+<input class="w-full bg-transparent outline-none font-body-md text-on-surface placeholder:text-outline-variant" id="buyer-name" name="buyerName" placeholder="VD: Anh Minh / Chị Lan (hoặc tên viết tắt)" required="" type="text"/>
 </div>
 </div>
 <!-- Phone Number -->
@@ -280,7 +281,7 @@
 <label class="font-label-md text-label-md text-on-surface" for="buyer-phone">Số điện thoại nhận hàng</label>
 <div class="flex items-center h-12 px-3 rounded-lg bg-surface-container-lowest text-on-surface focus-within:ring-1 focus-within:ring-primary">
 <span class="material-symbols-outlined text-outline text-[18px] mr-2">call</span>
-<input class="w-full bg-transparent outline-none font-body-md text-on-surface placeholder:text-outline-variant" id="buyer-phone" pattern="[0-9]{10,11}" placeholder="Số điện thoại nhận cuộc gọi giao hàng" required="" type="tel"/>
+<input class="w-full bg-transparent outline-none font-body-md text-on-surface placeholder:text-outline-variant" id="buyer-phone" name="buyerPhone" pattern="[0-9]{10,11}" placeholder="Số điện thoại nhận cuộc gọi giao hàng" required="" type="tel"/>
 </div>
 </div>
 <!-- Address -->
@@ -288,7 +289,7 @@
 <label class="font-label-md text-label-md text-on-surface" for="buyer-address">Địa chỉ giao hàng (Tam Điệp / Toàn Quốc)</label>
 <div class="flex items-center h-12 px-3 rounded-lg bg-surface-container-lowest text-on-surface focus-within:ring-1 focus-within:ring-primary">
 <span class="material-symbols-outlined text-outline text-[18px] mr-2">location_on</span>
-<input class="w-full bg-transparent outline-none font-body-md text-on-surface placeholder:text-outline-variant" id="buyer-address" placeholder="Số nhà, ngõ/phường (hoặc nhận tại bưu cục)" required="" type="text"/>
+<input class="w-full bg-transparent outline-none font-body-md text-on-surface placeholder:text-outline-variant" id="buyer-address" name="buyerAddress" placeholder="Số nhà, ngõ/phường (hoặc nhận tại bưu cục)" required="" type="text"/>
 </div>
 </div>
 <!-- Select Product -->
@@ -296,12 +297,12 @@
 <label class="font-label-md text-label-md text-on-surface" for="quick-order-product">Sản phẩm bạn muốn đặt</label>
 <div class="flex items-center h-12 px-3 rounded-lg bg-surface-container-lowest text-on-surface focus-within:ring-1 focus-within:ring-primary">
 <span class="material-symbols-outlined text-outline text-[18px] mr-2">inventory</span>
-<input class="w-full bg-transparent outline-none font-body-md text-on-surface" id="quick-order-product" type="text" value="Máy Massage Điểm G Luxury Rose - 650.000đ"/>
+<input class="w-full bg-transparent outline-none font-body-md text-on-surface" id="quick-order-product" name="product" type="text" value="Máy Massage Điểm G Luxury Rose - 650.000đ"/>
 </div>
 </div>
 <!-- Packaging Pre-Checked Box -->
 <div class="flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-lowest">
-<input checked="" class="w-4 h-4 rounded accent-primary text-on-primary" id="mask-name" type="checkbox"/>
+<input checked="" class="w-4 h-4 rounded accent-primary text-on-primary" id="mask-name" name="maskName" type="checkbox"/>
 <label class="font-body-sm text-body-sm text-on-surface select-none" for="mask-name">
           Che tên sản phẩm trên hóa đơn (Ghi: <span class="text-primary font-semibold">Mỹ Phẩm Chăm Sóc</span>)
         </label>
@@ -311,7 +312,7 @@
 <label class="font-label-md text-label-md text-on-surface" for="delivery-note">Ghi chú giao hàng bí mật</label>
 <div class="flex items-center h-12 px-3 rounded-lg bg-surface-container-lowest text-on-surface">
 <span class="material-symbols-outlined text-outline text-[18px] mr-2">chat_bubble</span>
-<input class="w-full bg-transparent outline-none font-body-md text-on-surface" id="delivery-note" type="text" value="Gọi trước 15 phút, giao kín đáo tận tay, không hỏi hàng"/>
+<input class="w-full bg-transparent outline-none font-body-md text-on-surface" id="delivery-note" name="deliveryNote" type="text" value="Gọi trước 15 phút, giao kín đáo tận tay, không hỏi hàng"/>
 </div>
 </div>
 <!-- Submit Button -->
@@ -449,14 +450,52 @@
 </div>
 </div>
 <script>
-  // Simple micro-interaction for smooth scrolling & form interaction
+  // URL Web App Google Apps Script: dán đường dẫn /exec sau khi triển khai.
+  const ORDER_EMAIL_WEB_APP_URL = "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE";
+
   document.addEventListener('DOMContentLoaded', () => {
-    // Quick add feedback click confirmation
     const form = document.getElementById('discreet-order-form');
+    const submitButton = form ? form.querySelector('button[type="submit"]') : null;
+    const successModal = document.getElementById('order-success-modal');
+
     if (form) {
-      form.addEventListener('submit', () => {
-        // Form submitted gracefully
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+
+        if (!ORDER_EMAIL_WEB_APP_URL || ORDER_EMAIL_WEB_APP_URL.includes('PASTE_YOUR_')) {
+          alert('Biểu mẫu chưa được kết nối email. Vui lòng hoàn tất cấu hình nhận đơn qua Gmail.');
+          return;
+        }
+
+        if (!/^https:\/\/script\.google\.com\/macros\/s\/.+\/exec$/.test(ORDER_EMAIL_WEB_APP_URL)) {
+          alert('Đường dẫn nhận đơn chưa đúng. Vui lòng kiểm tra URL Web App Google Apps Script.');
+          return;
+        }
+
+        if (submitButton) {
+          submitButton.disabled = true;
+          submitButton.querySelector('span:last-child').textContent = 'ĐANG GỬI ĐƠN HÀNG...';
+        }
+        form.action = ORDER_EMAIL_WEB_APP_URL;
+        form.submit();
       });
     }
+
+    window.addEventListener('message', (event) => {
+      const data = event.data;
+      if (!data || data.type !== 'KIEUTHU_ORDER_RESULT') return;
+
+      if (submitButton) {
+        submitButton.disabled = false;
+        submitButton.querySelector('span:last-child').textContent = 'XÁC NHẬN ĐẶT HÀNG BẢO MẬT';
+      }
+
+      if (data.success) {
+        if (successModal) successModal.classList.remove('hidden');
+        form.reset();
+      } else {
+        alert(data.message || 'Chưa gửi được đơn hàng. Vui lòng thử lại hoặc gọi shop.');
+      }
+    });
   });
 </script></main><div class="fixed bottom-16 inset-x-0 z-40 bg-surface-container/90 backdrop-blur-xl px-margin-mobile py-2 shadow-[0_-2px_12px_rgba(0,0,0,0.35)] flex items-center justify-between gap-space-sm"><a class="flex items-center gap-1.5 px-3 py-2 rounded-lg bg-primary-container text-primary font-label-md text-label-md min-h-[44px] shadow-[0_4px_16px_rgba(139,30,63,0.35)] active:scale-95 transition-transform flex-shrink-0" href="tel:0988263760"><span class="material-symbols-outlined text-[18px]">call</span><span class="font-bold">0988.263.760</span></a><div class="flex items-center gap-space-xs flex-1 justify-end"><a class="flex items-center gap-1 px-3 py-2 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md min-h-[44px] hover:text-primary active:scale-95 transition-transform" href="https://zalo.me/0988263760" target="_blank"><span class="material-symbols-outlined text-primary text-[18px]">chat</span><span class="hidden sm:inline">Zalo Kín Đáo</span><span class="sm:hidden">Zalo</span></a><a class="flex items-center justify-center w-11 h-11 rounded-lg bg-surface-container-highest text-on-surface hover:text-primary active:scale-95 transition-transform relative" data-path="shopping-cart" href="#"><span class="material-symbols-outlined text-[20px]">shopping_bag</span><span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-primary text-on-primary font-label-sm text-label-sm flex items-center justify-center font-bold">0</span></a></div></div><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface-container-low/95 backdrop-blur-xl shadow-[0_-1px_10px_rgba(0,0,0,0.4)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-16 px-space-xs"><a aria-current="page" class="flex flex-col items-center justify-center gap-0.5 w-16 h-14 transition-colors text-primary font-bold" data-path="home-shop" href="#"><span class="material-symbols-outlined text-[22px]">storefront</span><span class="font-label-sm text-label-sm">Trang Chủ</span></a><a class="flex flex-col items-center justify-center gap-0.5 w-16 h-14 text-on-surface-variant hover:text-on-surface transition-colors" data-path="product-catalog" href="#"><span class="material-symbols-outlined text-[22px]">category</span><span class="font-label-sm text-label-sm">Danh Mục</span></a><a class="flex flex-col items-center justify-center gap-0.5 w-16 h-14 text-on-surface-variant hover:text-on-surface transition-colors" data-path="discreet-consultation" href="#"><span class="material-symbols-outlined text-[22px]">support_agent</span><span class="font-label-sm text-label-sm">Tư Vấn 24/7</span></a><a class="flex flex-col items-center justify-center gap-0.5 w-16 h-14 text-on-surface-variant hover:text-on-surface transition-colors" data-path="shopping-cart" href="#"><span class="material-symbols-outlined text-[22px]">shopping_cart</span><span class="font-label-sm text-label-sm">Giỏ Hàng</span></a><a class="flex flex-col items-center justify-center gap-0.5 w-16 h-14 text-on-surface-variant hover:text-on-surface transition-colors" data-path="order-tracking" href="#"><span class="material-symbols-outlined text-[22px]">local_shipping</span><span class="font-label-sm text-label-sm">Tra Cứu</span></a></div></nav></body></html>
