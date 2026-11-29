@@ -159,108 +159,497 @@
 </section>
 <!-- Best Sellers Product Showcase (Card Grid) -->
 <section id="product-showcase" class="flex flex-col gap-space-sm">
-<div class="flex items-center justify-between">
-<div class="flex flex-col">
+<div class="flex flex-col gap-1">
 <div class="flex items-center gap-1.5">
 <span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
-<h2 class="font-headline-md text-headline-md text-on-surface">Top Sản Phẩm Yêu Thích</h2>
+<h2 class="font-headline-md text-headline-md text-on-surface">Sản Phẩm Theo Danh Mục</h2>
 </div>
-<span class="font-body-sm text-body-sm text-on-surface-variant">Khách hàng Tam Điệp tin dùng nhiều nhất</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">40 sản phẩm minh họa • Chọn danh mục để xem sản phẩm phù hợp</span>
+<p class="font-body-sm text-body-sm text-secondary">Lưu ý: Hình ảnh, tên gọi và giá dưới đây là nội dung minh họa để xem trước giao diện.</p>
 </div>
+<div class="grid grid-cols-2 gap-space-sm" id="product-card-grid">
+<article data-product-category="female" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa máy massage cá nhân màu hồng trên nền lụa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRY5EJ35tX45csOiZuSdwi2LFPEPLY2U5ZEo4YJlxVqXbw6csQjN4opOb5ilVC5PezAOpyGZHNSLpkiPBNhHc0sZED0Q-IEA1CyX0VnR5NHRYLdFKxEWfLXY3OJuEREV5Qj6d5UEg185w85VnBDpMDDdXW_XkIFjJ_AN0b5r-TVwSemtqeiRmxgR3YLDBuejKq4ZwOFNt0PTmqkjDAdfPl6fqFm7Tr9GzDDMKDBZjc"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 1</span>
 </div>
-<!-- Product 1: Máy Massage Điểm G Luxury Rose -->
-<div data-product-category="female" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md">
-<div class="relative w-full h-44 bg-surface-variant">
-<img class="w-full h-full object-cover" data-alt="Close up of a luxury rose-shaped intimate vibrator in blush pink color, waterproof silicone texture with water splashing elegantly around it, dramatic soft rose lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRY5EJ35tX45csOiZuSdwi2LFPEPLY2U5ZEo4YJlxVqXbw6csQjN4opOb5ilVC5PezAOpyGZHNSLpkiPBNhHc0sZED0Q-IEA1CyX0VnR5NHRYLdFKxEWfLXY3OJuEREV5Qj6d5UEg185w85VnBDpMDDdXW_XkIFjJ_AN0b5r-TVwSemtqeiRmxgR3YLDBuejKq4ZwOFNt0PTmqkjDAdfPl6fqFm7Tr9GzDDMKDBZjc"/>
-<div class="absolute top-2 left-2 px-2 py-1 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">
-          TIẾT KIỆM 200K
-        </div>
-<div class="absolute bottom-2 left-2 flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface/85 backdrop-blur-md text-primary font-label-sm text-label-sm">
-<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">star</span>
-<span class="font-bold">4.9/5 (182 đánh giá)</span>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Máy Massage Điểm G Luxury Rose</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Thiết kế nhỏ gọn, nhiều chế độ rung; chất liệu mềm mại.</p>
+<span class="font-body-sm text-primary font-bold">650.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Máy Massage Điểm G Luxury Rose - 650.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
 </div>
+</article>
+<article data-product-category="female" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa máy massage cá nhân màu hồng trên nền lụa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRY5EJ35tX45csOiZuSdwi2LFPEPLY2U5ZEo4YJlxVqXbw6csQjN4opOb5ilVC5PezAOpyGZHNSLpkiPBNhHc0sZED0Q-IEA1CyX0VnR5NHRYLdFKxEWfLXY3OJuEREV5Qj6d5UEg185w85VnBDpMDDdXW_XkIFjJ_AN0b5r-TVwSemtqeiRmxgR3YLDBuejKq4ZwOFNt0PTmqkjDAdfPl6fqFm7Tr9GzDDMKDBZjc"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 2</span>
 </div>
-<div class="p-space-sm flex flex-col gap-2">
-<div class="flex flex-col">
-<h3 class="font-headline-sm text-headline-sm text-on-surface">Máy Massage Điểm G Luxury Rose</h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
-            Thiết kế nụ hoa hồng kiêu kỳ, 10 tần số sóng rung êm ái, chống nước tuyệt đối IPX7, sạc từ tính tiện lợi.
-          </p>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Máy Massage Mini Lily</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Kiểu dáng tinh tế, dễ cầm nắm và vệ sinh.</p>
+<span class="font-body-sm text-primary font-bold">420.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Máy Massage Mini Lily - 420.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
 </div>
-<div class="flex items-baseline gap-2">
-<span class="font-headline-md text-headline-md text-primary">650.000đ</span>
-<span class="font-body-sm text-body-sm text-on-surface-variant line-through">850.000đ</span>
-<span class="ml-auto font-label-sm text-label-sm text-secondary bg-secondary-container/40 px-1.5 py-0.5 rounded">Freeship Tam Điệp</span>
+</article>
+<article data-product-category="female" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa máy massage cá nhân màu hồng trên nền lụa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRY5EJ35tX45csOiZuSdwi2LFPEPLY2U5ZEo4YJlxVqXbw6csQjN4opOb5ilVC5PezAOpyGZHNSLpkiPBNhHc0sZED0Q-IEA1CyX0VnR5NHRYLdFKxEWfLXY3OJuEREV5Qj6d5UEg185w85VnBDpMDDdXW_XkIFjJ_AN0b5r-TVwSemtqeiRmxgR3YLDBuejKq4ZwOFNt0PTmqkjDAdfPl6fqFm7Tr9GzDDMKDBZjc"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 3</span>
 </div>
-<button class="w-full h-11 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md flex items-center justify-center gap-2 active:scale-95 transition-transform shadow-md" onclick="document.getElementById('quick-order-product').value='Máy Massage Điểm G Luxury Rose - 650.000đ'; document.getElementById('order-form-anchor').scrollIntoView({behavior: 'smooth'});">
-<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
-<span>Đặt Hàng Kín Đáo Ngay</span>
-</button>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Máy Massage Wand Velvet</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Thiết kế tay cầm tiện lợi, nhiều mức điều chỉnh.</p>
+<span class="font-body-sm text-primary font-bold">890.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Máy Massage Wand Velvet - 890.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
 </div>
+</article>
+<article data-product-category="female" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa máy massage cá nhân màu hồng trên nền lụa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRY5EJ35tX45csOiZuSdwi2LFPEPLY2U5ZEo4YJlxVqXbw6csQjN4opOb5ilVC5PezAOpyGZHNSLpkiPBNhHc0sZED0Q-IEA1CyX0VnR5NHRYLdFKxEWfLXY3OJuEREV5Qj6d5UEg185w85VnBDpMDDdXW_XkIFjJ_AN0b5r-TVwSemtqeiRmxgR3YLDBuejKq4ZwOFNt0PTmqkjDAdfPl6fqFm7Tr9GzDDMKDBZjc"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 4</span>
 </div>
-<!-- Product 2: Cốc Tự Động Dynamic Pro Cho Nam -->
-<div data-product-category="male" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md">
-<div class="relative w-full h-44 bg-surface-variant">
-<img class="w-full h-full object-cover" data-alt="Sophisticated male masturbation wellness cup with smart LED indicator and heating coil illustration, sleek matte black finish on velvet fabric, professional dark luxury product capture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR5cwhRFubYN5rngY_G5QNorHDAbtHQfGM67uJQRvh-5vCRkWhlGr4IkrS3qkvqG6A_E6-VEMujogOA69i2PT_ts0lcIrz0jBQnWskUy2Q8SAwsIgla4wiwSGPq4LdJRI-Nl9ScbU69q1aVvQczOK7nUS8ThxMrj90K2Abdnkf5_atuM5RnQTytL81wMeMCQnCCQ1yYxCCH2_PZrDZCSDdLqVOISg16TDbc1tqrnSW"/>
-<div class="absolute top-2 left-2 px-2 py-1 rounded bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold">
-          BEST SELLER PHÁI MẠNH
-        </div>
-<div class="absolute bottom-2 left-2 flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface/85 backdrop-blur-md text-primary font-label-sm text-label-sm">
-<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">star</span>
-<span class="font-bold">5.0/5 (240 đánh giá)</span>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Máy Massage Không Dây Pearl</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Sạc tiện dụng, kiểu dáng thanh lịch.</p>
+<span class="font-body-sm text-primary font-bold">560.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Máy Massage Không Dây Pearl - 560.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
 </div>
+</article>
+<article data-product-category="female" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa máy massage cá nhân màu hồng trên nền lụa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRY5EJ35tX45csOiZuSdwi2LFPEPLY2U5ZEo4YJlxVqXbw6csQjN4opOb5ilVC5PezAOpyGZHNSLpkiPBNhHc0sZED0Q-IEA1CyX0VnR5NHRYLdFKxEWfLXY3OJuEREV5Qj6d5UEg185w85VnBDpMDDdXW_XkIFjJ_AN0b5r-TVwSemtqeiRmxgR3YLDBuejKq4ZwOFNt0PTmqkjDAdfPl6fqFm7Tr9GzDDMKDBZjc"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 5</span>
 </div>
-<div class="p-space-sm flex flex-col gap-2">
-<div class="flex flex-col">
-<h3 class="font-headline-sm text-headline-sm text-on-surface">Cốc Massage Tự Động Dynamic Pro</h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
-            Công nghệ xoay &amp; hút chân không nhịp nhàng, chế độ sưởi ấm 40°C chân thực, ruột silicon y sinh mềm mại tháo rời vệ sinh.
-          </p>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Máy Massage Đa Năng Sakura</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Nhiều chế độ hoạt động, thiết kế chống nước theo mô tả mẫu.</p>
+<span class="font-body-sm text-primary font-bold">720.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Máy Massage Đa Năng Sakura - 720.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
 </div>
-<div class="flex items-baseline gap-2">
-<span class="font-headline-md text-headline-md text-primary">790.000đ</span>
-<span class="font-body-sm text-body-sm text-on-surface-variant line-through">990.000đ</span>
-<span class="ml-auto font-label-sm text-label-sm text-secondary bg-secondary-container/40 px-1.5 py-0.5 rounded">Tặng Gel 100ml</span>
+</article>
+<article data-product-category="female" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa máy massage cá nhân màu hồng trên nền lụa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRY5EJ35tX45csOiZuSdwi2LFPEPLY2U5ZEo4YJlxVqXbw6csQjN4opOb5ilVC5PezAOpyGZHNSLpkiPBNhHc0sZED0Q-IEA1CyX0VnR5NHRYLdFKxEWfLXY3OJuEREV5Qj6d5UEg185w85VnBDpMDDdXW_XkIFjJ_AN0b5r-TVwSemtqeiRmxgR3YLDBuejKq4ZwOFNt0PTmqkjDAdfPl6fqFm7Tr9GzDDMKDBZjc"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 6</span>
 </div>
-<button class="w-full h-11 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md flex items-center justify-center gap-2 active:scale-95 transition-transform shadow-md" onclick="document.getElementById('quick-order-product').value='Cốc Massage Dynamic Pro - 790.000đ'; document.getElementById('order-form-anchor').scrollIntoView({behavior: 'smooth'});">
-<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
-<span>Đặt Hàng Kín Đáo Ngay</span>
-</button>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Máy Massage Mini Pocket</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Kích thước nhỏ gọn, thuận tiện bảo quản.</p>
+<span class="font-body-sm text-primary font-bold">350.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Máy Massage Mini Pocket - 350.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
 </div>
+</article>
+<article data-product-category="female" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa máy massage cá nhân màu hồng trên nền lụa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRY5EJ35tX45csOiZuSdwi2LFPEPLY2U5ZEo4YJlxVqXbw6csQjN4opOb5ilVC5PezAOpyGZHNSLpkiPBNhHc0sZED0Q-IEA1CyX0VnR5NHRYLdFKxEWfLXY3OJuEREV5Qj6d5UEg185w85VnBDpMDDdXW_XkIFjJ_AN0b5r-TVwSemtqeiRmxgR3YLDBuejKq4ZwOFNt0PTmqkjDAdfPl6fqFm7Tr9GzDDMKDBZjc"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 7</span>
 </div>
-<!-- 2 Column Compact Products -->
-<div class="grid grid-cols-2 gap-space-sm">
-<!-- Product 3: Gel Bôi Trơn Durex Gốc Nước -->
-<div data-product-category="care" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md">
-<div class="relative w-full h-28 bg-surface-variant">
-<img class="w-full h-full object-cover" data-alt="Durex natural water based lubricant bottle on clean dark surface with fresh clear water ripples, high resolution studio commercial shot." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMui3VEdspROWjFnJyPtiKkl36hEXiwZgSFEXL1-U6eW1cMOkqaUAW_MAfLMqvwTAnCQ2o_eK_YEJhZh21VxIqPym1C8QEvlExMtqHGgwsyUI1ZlvfxqT9HbAVBxVxAIfgspjRjxq7GgSOjD7AZNJMzSGju3YevdlLWIJRfiRTYguBf_9cm22fUgdCIcNY5a-n7lC_jn-fApSzmLB04hilop4g9YmIeuL6AB2yhmoX"/>
-<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface-container-highest text-on-surface font-label-sm text-[9px] font-bold">CHÍNH HÃNG</span>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Máy Massage Soft Touch</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Bề mặt mềm mại, thao tác đơn giản.</p>
+<span class="font-body-sm text-primary font-bold">490.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Máy Massage Soft Touch - 490.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
 </div>
-<div class="p-2.5 flex flex-col gap-1.5">
-<span class="font-headline-sm text-headline-sm text-on-surface text-[14px] line-clamp-1">Gel Durex Tự Nhiên 100ml</span>
-<span class="font-body-sm text-body-sm text-primary font-semibold">180.000đ</span>
-<button class="w-full h-9 rounded-lg bg-surface-container-highest text-on-surface font-label-md text-label-md hover:bg-primary-container hover:text-on-primary transition-colors flex items-center justify-center" onclick="document.getElementById('quick-order-product').value='Gel Durex Gốc Nước 100ml - 180.000đ'; document.getElementById('order-form-anchor').scrollIntoView({behavior: 'smooth'});">
-            Đặt Kín
-          </button>
+</article>
+<article data-product-category="female" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa máy massage cá nhân màu hồng trên nền lụa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRY5EJ35tX45csOiZuSdwi2LFPEPLY2U5ZEo4YJlxVqXbw6csQjN4opOb5ilVC5PezAOpyGZHNSLpkiPBNhHc0sZED0Q-IEA1CyX0VnR5NHRYLdFKxEWfLXY3OJuEREV5Qj6d5UEg185w85VnBDpMDDdXW_XkIFjJ_AN0b5r-TVwSemtqeiRmxgR3YLDBuejKq4ZwOFNt0PTmqkjDAdfPl6fqFm7Tr9GzDDMKDBZjc"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 8</span>
 </div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Máy Massage Premium Rose</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Phiên bản minh họa phong cách cao cấp.</p>
+<span class="font-body-sm text-primary font-bold">950.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Máy Massage Premium Rose - 950.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
 </div>
-<!-- Product 4: Combo Bao Cao Su Siêu Mỏng -->
-<div data-product-category="care accessories" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md">
-<div class="relative w-full h-28 bg-surface-variant">
-<img class="w-full h-full object-cover" data-alt="Discreet ultra thin condom luxury golden box on dark silk backdrop, minimal and refined lifestyle design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBt1_vjSPO49aa4h7EE3MWN4MQyoHnOcWcLRk_sRng6VwucQyDVZiOFdioFUatF0-CCOxwkAjbEse_zW6mwqq5uvjR0u4kJK2zy-Q4c_PEX0MNtS9AgSMSua4a7WIbJpaRu0vo-sN3aTNXk3TOiynb7G0kACd7KiIf-3gvX6s1t8h2WRWUCkJiirHrAS5oF921yexV0z5qlt_VWJLQ2VAjtPo4BdBhB5jrLBIEzHYoe"/>
-<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface-container-highest text-on-surface font-label-sm text-[9px] font-bold">KÉO DÀI</span>
+</article>
+<article data-product-category="female" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa máy massage cá nhân màu hồng trên nền lụa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRY5EJ35tX45csOiZuSdwi2LFPEPLY2U5ZEo4YJlxVqXbw6csQjN4opOb5ilVC5PezAOpyGZHNSLpkiPBNhHc0sZED0Q-IEA1CyX0VnR5NHRYLdFKxEWfLXY3OJuEREV5Qj6d5UEg185w85VnBDpMDDdXW_XkIFjJ_AN0b5r-TVwSemtqeiRmxgR3YLDBuejKq4ZwOFNt0PTmqkjDAdfPl6fqFm7Tr9GzDDMKDBZjc"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 9</span>
 </div>
-<div class="p-2.5 flex flex-col gap-1.5">
-<span class="font-headline-sm text-headline-sm text-on-surface text-[14px] line-clamp-1">Combo BCS Siêu Mỏng Khóa Lâu</span>
-<span class="font-body-sm text-body-sm text-primary font-semibold">150.000đ <span class="text-on-surface-variant font-normal text-[11px]">/10c</span></span>
-<button class="w-full h-9 rounded-lg bg-surface-container-highest text-on-surface font-label-md text-label-md hover:bg-primary-container hover:text-on-primary transition-colors flex items-center justify-center" onclick="document.getElementById('quick-order-product').value='Combo BCS Siêu Mỏng Khóa Lâu (10c) - 150.000đ'; document.getElementById('order-form-anchor').scrollIntoView({behavior: 'smooth'});">
-            Đặt Kín
-          </button>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Máy Massage Aqua</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Thiết kế tối giản, dễ làm sạch.</p>
+<span class="font-body-sm text-primary font-bold">680.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Máy Massage Aqua - 680.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
 </div>
+</article>
+<article data-product-category="female" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa máy massage cá nhân màu hồng trên nền lụa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRY5EJ35tX45csOiZuSdwi2LFPEPLY2U5ZEo4YJlxVqXbw6csQjN4opOb5ilVC5PezAOpyGZHNSLpkiPBNhHc0sZED0Q-IEA1CyX0VnR5NHRYLdFKxEWfLXY3OJuEREV5Qj6d5UEg185w85VnBDpMDDdXW_XkIFjJ_AN0b5r-TVwSemtqeiRmxgR3YLDBuejKq4ZwOFNt0PTmqkjDAdfPl6fqFm7Tr9GzDDMKDBZjc"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 10</span>
 </div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Máy Massage Love Wave</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Nhiều cấp độ tùy chỉnh, kiểu dáng hiện đại.</p>
+<span class="font-body-sm text-primary font-bold">530.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Máy Massage Love Wave - 530.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="male" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa thiết bị chăm sóc cá nhân nam màu đen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR5cwhRFubYN5rngY_G5QNorHDAbtHQfGM67uJQRvh-5vCRkWhlGr4IkrS3qkvqG6A_E6-VEMujogOA69i2PT_ts0lcIrz0jBQnWskUy2Q8SAwsIgla4wiwSGPq4LdJRI-Nl9ScbU69q1aVvQczOK7nUS8ThxMrj90K2Abdnkf5_atuM5RnQTytL81wMeMCQnCCQ1yYxCCH2_PZrDZCSDdLqVOISg16TDbc1tqrnSW"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 1</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Cốc Massage Tự Động Dynamic Pro</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Thiết kế tự động, nhiều chế độ tùy chỉnh.</p>
+<span class="font-body-sm text-primary font-bold">790.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Cốc Massage Tự Động Dynamic Pro - 790.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="male" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa thiết bị chăm sóc cá nhân nam màu đen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR5cwhRFubYN5rngY_G5QNorHDAbtHQfGM67uJQRvh-5vCRkWhlGr4IkrS3qkvqG6A_E6-VEMujogOA69i2PT_ts0lcIrz0jBQnWskUy2Q8SAwsIgla4wiwSGPq4LdJRI-Nl9ScbU69q1aVvQczOK7nUS8ThxMrj90K2Abdnkf5_atuM5RnQTytL81wMeMCQnCCQ1yYxCCH2_PZrDZCSDdLqVOISg16TDbc1tqrnSW"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 2</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Cốc Massage Smart Cup</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Kiểu dáng gọn, dễ tháo lắp vệ sinh.</p>
+<span class="font-body-sm text-primary font-bold">590.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Cốc Massage Smart Cup - 590.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="male" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa thiết bị chăm sóc cá nhân nam màu đen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR5cwhRFubYN5rngY_G5QNorHDAbtHQfGM67uJQRvh-5vCRkWhlGr4IkrS3qkvqG6A_E6-VEMujogOA69i2PT_ts0lcIrz0jBQnWskUy2Q8SAwsIgla4wiwSGPq4LdJRI-Nl9ScbU69q1aVvQczOK7nUS8ThxMrj90K2Abdnkf5_atuM5RnQTytL81wMeMCQnCCQ1yYxCCH2_PZrDZCSDdLqVOISg16TDbc1tqrnSW"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 3</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Cốc Massage Heat Control</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Mẫu minh họa có chức năng điều chỉnh nhiệt.</p>
+<span class="font-body-sm text-primary font-bold">850.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Cốc Massage Heat Control - 850.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="male" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa thiết bị chăm sóc cá nhân nam màu đen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR5cwhRFubYN5rngY_G5QNorHDAbtHQfGM67uJQRvh-5vCRkWhlGr4IkrS3qkvqG6A_E6-VEMujogOA69i2PT_ts0lcIrz0jBQnWskUy2Q8SAwsIgla4wiwSGPq4LdJRI-Nl9ScbU69q1aVvQczOK7nUS8ThxMrj90K2Abdnkf5_atuM5RnQTytL81wMeMCQnCCQ1yYxCCH2_PZrDZCSDdLqVOISg16TDbc1tqrnSW"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 4</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Cốc Massage Silent Pro</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Thiết kế hướng đến trải nghiệm vận hành êm.</p>
+<span class="font-body-sm text-primary font-bold">720.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Cốc Massage Silent Pro - 720.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="male" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa thiết bị chăm sóc cá nhân nam màu đen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR5cwhRFubYN5rngY_G5QNorHDAbtHQfGM67uJQRvh-5vCRkWhlGr4IkrS3qkvqG6A_E6-VEMujogOA69i2PT_ts0lcIrz0jBQnWskUy2Q8SAwsIgla4wiwSGPq4LdJRI-Nl9ScbU69q1aVvQczOK7nUS8ThxMrj90K2Abdnkf5_atuM5RnQTytL81wMeMCQnCCQ1yYxCCH2_PZrDZCSDdLqVOISg16TDbc1tqrnSW"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 5</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Cốc Massage Flexi</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Kiểu dáng nhỏ gọn, dễ cất giữ.</p>
+<span class="font-body-sm text-primary font-bold">460.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Cốc Massage Flexi - 460.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="male" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa thiết bị chăm sóc cá nhân nam màu đen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR5cwhRFubYN5rngY_G5QNorHDAbtHQfGM67uJQRvh-5vCRkWhlGr4IkrS3qkvqG6A_E6-VEMujogOA69i2PT_ts0lcIrz0jBQnWskUy2Q8SAwsIgla4wiwSGPq4LdJRI-Nl9ScbU69q1aVvQczOK7nUS8ThxMrj90K2Abdnkf5_atuM5RnQTytL81wMeMCQnCCQ1yYxCCH2_PZrDZCSDdLqVOISg16TDbc1tqrnSW"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 6</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Cốc Massage Premium X</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Phiên bản minh họa dòng cao cấp.</p>
+<span class="font-body-sm text-primary font-bold">990.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Cốc Massage Premium X - 990.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="male" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa thiết bị chăm sóc cá nhân nam màu đen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR5cwhRFubYN5rngY_G5QNorHDAbtHQfGM67uJQRvh-5vCRkWhlGr4IkrS3qkvqG6A_E6-VEMujogOA69i2PT_ts0lcIrz0jBQnWskUy2Q8SAwsIgla4wiwSGPq4LdJRI-Nl9ScbU69q1aVvQczOK7nUS8ThxMrj90K2Abdnkf5_atuM5RnQTytL81wMeMCQnCCQ1yYxCCH2_PZrDZCSDdLqVOISg16TDbc1tqrnSW"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 7</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Cốc Massage Easy Clean</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Cấu tạo thuận tiện vệ sinh sau khi sử dụng.</p>
+<span class="font-body-sm text-primary font-bold">640.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Cốc Massage Easy Clean - 640.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="male" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa thiết bị chăm sóc cá nhân nam màu đen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR5cwhRFubYN5rngY_G5QNorHDAbtHQfGM67uJQRvh-5vCRkWhlGr4IkrS3qkvqG6A_E6-VEMujogOA69i2PT_ts0lcIrz0jBQnWskUy2Q8SAwsIgla4wiwSGPq4LdJRI-Nl9ScbU69q1aVvQczOK7nUS8ThxMrj90K2Abdnkf5_atuM5RnQTytL81wMeMCQnCCQ1yYxCCH2_PZrDZCSDdLqVOISg16TDbc1tqrnSW"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 8</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Cốc Massage Auto Wave</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Nhiều chế độ hoạt động để lựa chọn.</p>
+<span class="font-body-sm text-primary font-bold">880.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Cốc Massage Auto Wave - 880.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="male" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa thiết bị chăm sóc cá nhân nam màu đen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR5cwhRFubYN5rngY_G5QNorHDAbtHQfGM67uJQRvh-5vCRkWhlGr4IkrS3qkvqG6A_E6-VEMujogOA69i2PT_ts0lcIrz0jBQnWskUy2Q8SAwsIgla4wiwSGPq4LdJRI-Nl9ScbU69q1aVvQczOK7nUS8ThxMrj90K2Abdnkf5_atuM5RnQTytL81wMeMCQnCCQ1yYxCCH2_PZrDZCSDdLqVOISg16TDbc1tqrnSW"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 9</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Cốc Massage Compact</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Thiết kế tối giản, tiện bảo quản.</p>
+<span class="font-body-sm text-primary font-bold">390.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Cốc Massage Compact - 390.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="male" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa thiết bị chăm sóc cá nhân nam màu đen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR5cwhRFubYN5rngY_G5QNorHDAbtHQfGM67uJQRvh-5vCRkWhlGr4IkrS3qkvqG6A_E6-VEMujogOA69i2PT_ts0lcIrz0jBQnWskUy2Q8SAwsIgla4wiwSGPq4LdJRI-Nl9ScbU69q1aVvQczOK7nUS8ThxMrj90K2Abdnkf5_atuM5RnQTytL81wMeMCQnCCQ1yYxCCH2_PZrDZCSDdLqVOISg16TDbc1tqrnSW"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 10</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Cốc Massage Dynamic Plus</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Mẫu minh họa với nhiều tùy chọn điều khiển.</p>
+<span class="font-body-sm text-primary font-bold">920.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Cốc Massage Dynamic Plus - 920.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="care" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa gel chăm sóc cá nhân và sản phẩm bảo vệ" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMui3VEdspROWjFnJyPtiKkl36hEXiwZgSFEXL1-U6eW1cMOkqaUAW_MAfLMqvwTAnCQ2o_eK_YEJhZh21VxIqPym1C8QEvlExMtqHGgwsyUI1ZlvfxqT9HbAVBxVxAIfgspjRjxq7GgSOjD7AZNJMzSGju3YevdlLWIJRfiRTYguBf_9cm22fUgdCIcNY5a-n7lC_jn-fApSzmLB04hilop4g9YmIeuL6AB2yhmoX"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 1</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Gel Durex Tự Nhiên 100ml</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Gel gốc nước, hỗ trợ giảm ma sát; đọc kỹ hướng dẫn trước khi dùng.</p>
+<span class="font-body-sm text-primary font-bold">180.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Gel Durex Tự Nhiên 100ml - 180.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="care" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa gel chăm sóc cá nhân và sản phẩm bảo vệ" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMui3VEdspROWjFnJyPtiKkl36hEXiwZgSFEXL1-U6eW1cMOkqaUAW_MAfLMqvwTAnCQ2o_eK_YEJhZh21VxIqPym1C8QEvlExMtqHGgwsyUI1ZlvfxqT9HbAVBxVxAIfgspjRjxq7GgSOjD7AZNJMzSGju3YevdlLWIJRfiRTYguBf_9cm22fUgdCIcNY5a-n7lC_jn-fApSzmLB04hilop4g9YmIeuL6AB2yhmoX"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 2</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Gel Bôi Trơn Aqua 100ml</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Dạng gel gốc nước, dễ làm sạch.</p>
+<span class="font-body-sm text-primary font-bold">120.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Gel Bôi Trơn Aqua 100ml - 120.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="care" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa gel chăm sóc cá nhân và sản phẩm bảo vệ" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMui3VEdspROWjFnJyPtiKkl36hEXiwZgSFEXL1-U6eW1cMOkqaUAW_MAfLMqvwTAnCQ2o_eK_YEJhZh21VxIqPym1C8QEvlExMtqHGgwsyUI1ZlvfxqT9HbAVBxVxAIfgspjRjxq7GgSOjD7AZNJMzSGju3YevdlLWIJRfiRTYguBf_9cm22fUgdCIcNY5a-n7lC_jn-fApSzmLB04hilop4g9YmIeuL6AB2yhmoX"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 3</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Gel Dịu Nhẹ Sensitive</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Dòng minh họa dành cho nhu cầu chăm sóc cá nhân.</p>
+<span class="font-body-sm text-primary font-bold">165.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Gel Dịu Nhẹ Sensitive - 165.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="care" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa gel chăm sóc cá nhân và sản phẩm bảo vệ" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMui3VEdspROWjFnJyPtiKkl36hEXiwZgSFEXL1-U6eW1cMOkqaUAW_MAfLMqvwTAnCQ2o_eK_YEJhZh21VxIqPym1C8QEvlExMtqHGgwsyUI1ZlvfxqT9HbAVBxVxAIfgspjRjxq7GgSOjD7AZNJMzSGju3YevdlLWIJRfiRTYguBf_9cm22fUgdCIcNY5a-n7lC_jn-fApSzmLB04hilop4g9YmIeuL6AB2yhmoX"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 4</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Gel Lô Hội Aloe 80ml</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Kết cấu gel, đóng chai nhỏ gọn.</p>
+<span class="font-body-sm text-primary font-bold">145.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Gel Lô Hội Aloe 80ml - 145.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="care" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa gel chăm sóc cá nhân và sản phẩm bảo vệ" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMui3VEdspROWjFnJyPtiKkl36hEXiwZgSFEXL1-U6eW1cMOkqaUAW_MAfLMqvwTAnCQ2o_eK_YEJhZh21VxIqPym1C8QEvlExMtqHGgwsyUI1ZlvfxqT9HbAVBxVxAIfgspjRjxq7GgSOjD7AZNJMzSGju3YevdlLWIJRfiRTYguBf_9cm22fUgdCIcNY5a-n7lC_jn-fApSzmLB04hilop4g9YmIeuL6AB2yhmoX"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 5</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Bao Cao Su Siêu Mỏng 3 Chiếc</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Sản phẩm bảo vệ dùng một lần; kiểm tra hạn sử dụng.</p>
+<span class="font-body-sm text-primary font-bold">45.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Bao Cao Su Siêu Mỏng 3 Chiếc - 45.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="care" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa gel chăm sóc cá nhân và sản phẩm bảo vệ" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMui3VEdspROWjFnJyPtiKkl36hEXiwZgSFEXL1-U6eW1cMOkqaUAW_MAfLMqvwTAnCQ2o_eK_YEJhZh21VxIqPym1C8QEvlExMtqHGgwsyUI1ZlvfxqT9HbAVBxVxAIfgspjRjxq7GgSOjD7AZNJMzSGju3YevdlLWIJRfiRTYguBf_9cm22fUgdCIcNY5a-n7lC_jn-fApSzmLB04hilop4g9YmIeuL6AB2yhmoX"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 6</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Bao Cao Su Ultra Thin 10 Chiếc</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Hộp 10 chiếc minh họa, xem thông tin trên bao bì.</p>
+<span class="font-body-sm text-primary font-bold">150.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Bao Cao Su Ultra Thin 10 Chiếc - 150.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="care" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa gel chăm sóc cá nhân và sản phẩm bảo vệ" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMui3VEdspROWjFnJyPtiKkl36hEXiwZgSFEXL1-U6eW1cMOkqaUAW_MAfLMqvwTAnCQ2o_eK_YEJhZh21VxIqPym1C8QEvlExMtqHGgwsyUI1ZlvfxqT9HbAVBxVxAIfgspjRjxq7GgSOjD7AZNJMzSGju3YevdlLWIJRfiRTYguBf_9cm22fUgdCIcNY5a-n7lC_jn-fApSzmLB04hilop4g9YmIeuL6AB2yhmoX"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 7</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Bao Cao Su Gân Gai 3 Chiếc</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Sản phẩm bảo vệ; sử dụng đúng hướng dẫn.</p>
+<span class="font-body-sm text-primary font-bold">55.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Bao Cao Su Gân Gai 3 Chiếc - 55.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="care" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa gel chăm sóc cá nhân và sản phẩm bảo vệ" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMui3VEdspROWjFnJyPtiKkl36hEXiwZgSFEXL1-U6eW1cMOkqaUAW_MAfLMqvwTAnCQ2o_eK_YEJhZh21VxIqPym1C8QEvlExMtqHGgwsyUI1ZlvfxqT9HbAVBxVxAIfgspjRjxq7GgSOjD7AZNJMzSGju3YevdlLWIJRfiRTYguBf_9cm22fUgdCIcNY5a-n7lC_jn-fApSzmLB04hilop4g9YmIeuL6AB2yhmoX"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 8</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Gel Bôi Trơn Dịu Mát</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Gel chăm sóc cá nhân, tiện mang theo.</p>
+<span class="font-body-sm text-primary font-bold">175.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Gel Bôi Trơn Dịu Mát - 175.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="care" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa gel chăm sóc cá nhân và sản phẩm bảo vệ" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMui3VEdspROWjFnJyPtiKkl36hEXiwZgSFEXL1-U6eW1cMOkqaUAW_MAfLMqvwTAnCQ2o_eK_YEJhZh21VxIqPym1C8QEvlExMtqHGgwsyUI1ZlvfxqT9HbAVBxVxAIfgspjRjxq7GgSOjD7AZNJMzSGju3YevdlLWIJRfiRTYguBf_9cm22fUgdCIcNY5a-n7lC_jn-fApSzmLB04hilop4g9YmIeuL6AB2yhmoX"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 9</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Combo Gel &amp; Bao Cao Su</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Bộ sản phẩm minh họa tiện lợi.</p>
+<span class="font-body-sm text-primary font-bold">210.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Combo Gel & Bao Cao Su - 210.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="care" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa gel chăm sóc cá nhân và sản phẩm bảo vệ" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMui3VEdspROWjFnJyPtiKkl36hEXiwZgSFEXL1-U6eW1cMOkqaUAW_MAfLMqvwTAnCQ2o_eK_YEJhZh21VxIqPym1C8QEvlExMtqHGgwsyUI1ZlvfxqT9HbAVBxVxAIfgspjRjxq7GgSOjD7AZNJMzSGju3YevdlLWIJRfiRTYguBf_9cm22fUgdCIcNY5a-n7lC_jn-fApSzmLB04hilop4g9YmIeuL6AB2yhmoX"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 10</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Bao Cao Su Natural 12 Chiếc</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Hộp 12 chiếc minh họa, bảo quản nơi khô mát.</p>
+<span class="font-body-sm text-primary font-bold">165.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Bao Cao Su Natural 12 Chiếc - 165.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="accessories" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa đồ ngủ và phụ kiện trên nền satin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPmNVlLdy__sZ4nktv_Mdnuxk6M5LpAlMPD8MHiamOt-zIorz-IxHoHmjQb7PBIEI499PqiPT2ft8F1eIeNfYnOrAKT1mKB5kTNOjbfo9Hq4uOJcMAdAg3a0ma_COWMJNnmVSDTE2fYJixGBzaIPgZ82S8ut8O-0YRKSVpb-YYyr9OzWk7qzmLqcoOYNkCnkEiWcFBBg5QUogT0be-rGqCmcnX6v-erV9GUeU3zqaP"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 1</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Đồ Ngủ Satin Rose</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Bộ đồ ngủ satin phong cách thanh lịch.</p>
+<span class="font-body-sm text-primary font-bold">320.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Đồ Ngủ Satin Rose - 320.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="accessories" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa đồ ngủ và phụ kiện trên nền satin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPmNVlLdy__sZ4nktv_Mdnuxk6M5LpAlMPD8MHiamOt-zIorz-IxHoHmjQb7PBIEI499PqiPT2ft8F1eIeNfYnOrAKT1mKB5kTNOjbfo9Hq4uOJcMAdAg3a0ma_COWMJNnmVSDTE2fYJixGBzaIPgZ82S8ut8O-0YRKSVpb-YYyr9OzWk7qzmLqcoOYNkCnkEiWcFBBg5QUogT0be-rGqCmcnX6v-erV9GUeU3zqaP"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 2</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Váy Ngủ Lace Premium</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Thiết kế ren tinh tế, chất liệu mềm mại.</p>
+<span class="font-body-sm text-primary font-bold">390.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Váy Ngủ Lace Premium - 390.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="accessories" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa đồ ngủ và phụ kiện trên nền satin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPmNVlLdy__sZ4nktv_Mdnuxk6M5LpAlMPD8MHiamOt-zIorz-IxHoHmjQb7PBIEI499PqiPT2ft8F1eIeNfYnOrAKT1mKB5kTNOjbfo9Hq4uOJcMAdAg3a0ma_COWMJNnmVSDTE2fYJixGBzaIPgZ82S8ut8O-0YRKSVpb-YYyr9OzWk7qzmLqcoOYNkCnkEiWcFBBg5QUogT0be-rGqCmcnX6v-erV9GUeU3zqaP"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 3</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Bộ Đồ Ngủ Silk Touch</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Phong cách tối giản, phù hợp làm quà tặng.</p>
+<span class="font-body-sm text-primary font-bold">450.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Bộ Đồ Ngủ Silk Touch - 450.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="accessories" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa đồ ngủ và phụ kiện trên nền satin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPmNVlLdy__sZ4nktv_Mdnuxk6M5LpAlMPD8MHiamOt-zIorz-IxHoHmjQb7PBIEI499PqiPT2ft8F1eIeNfYnOrAKT1mKB5kTNOjbfo9Hq4uOJcMAdAg3a0ma_COWMJNnmVSDTE2fYJixGBzaIPgZ82S8ut8O-0YRKSVpb-YYyr9OzWk7qzmLqcoOYNkCnkEiWcFBBg5QUogT0be-rGqCmcnX6v-erV9GUeU3zqaP"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 4</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Áo Choàng Satin</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Áo choàng nhẹ, dễ phối cùng đồ ngủ.</p>
+<span class="font-body-sm text-primary font-bold">280.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Áo Choàng Satin - 280.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="accessories" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa đồ ngủ và phụ kiện trên nền satin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPmNVlLdy__sZ4nktv_Mdnuxk6M5LpAlMPD8MHiamOt-zIorz-IxHoHmjQb7PBIEI499PqiPT2ft8F1eIeNfYnOrAKT1mKB5kTNOjbfo9Hq4uOJcMAdAg3a0ma_COWMJNnmVSDTE2fYJixGBzaIPgZ82S8ut8O-0YRKSVpb-YYyr9OzWk7qzmLqcoOYNkCnkEiWcFBBg5QUogT0be-rGqCmcnX6v-erV9GUeU3zqaP"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 5</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Set Nội Y Classic</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Bộ nội y phong cách cổ điển.</p>
+<span class="font-body-sm text-primary font-bold">350.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Set Nội Y Classic - 350.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="accessories" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa đồ ngủ và phụ kiện trên nền satin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPmNVlLdy__sZ4nktv_Mdnuxk6M5LpAlMPD8MHiamOt-zIorz-IxHoHmjQb7PBIEI499PqiPT2ft8F1eIeNfYnOrAKT1mKB5kTNOjbfo9Hq4uOJcMAdAg3a0ma_COWMJNnmVSDTE2fYJixGBzaIPgZ82S8ut8O-0YRKSVpb-YYyr9OzWk7qzmLqcoOYNkCnkEiWcFBBg5QUogT0be-rGqCmcnX6v-erV9GUeU3zqaP"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 6</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Tất Lưới Thời Trang</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Phụ kiện thời trang dễ kết hợp.</p>
+<span class="font-body-sm text-primary font-bold">95.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Tất Lưới Thời Trang - 95.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="accessories" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa đồ ngủ và phụ kiện trên nền satin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPmNVlLdy__sZ4nktv_Mdnuxk6M5LpAlMPD8MHiamOt-zIorz-IxHoHmjQb7PBIEI499PqiPT2ft8F1eIeNfYnOrAKT1mKB5kTNOjbfo9Hq4uOJcMAdAg3a0ma_COWMJNnmVSDTE2fYJixGBzaIPgZ82S8ut8O-0YRKSVpb-YYyr9OzWk7qzmLqcoOYNkCnkEiWcFBBg5QUogT0be-rGqCmcnX6v-erV9GUeU3zqaP"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 7</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Mặt Nạ Ngủ Satin</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Phụ kiện mềm mại hỗ trợ che sáng khi nghỉ ngơi.</p>
+<span class="font-body-sm text-primary font-bold">85.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Mặt Nạ Ngủ Satin - 85.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="accessories" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa đồ ngủ và phụ kiện trên nền satin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPmNVlLdy__sZ4nktv_Mdnuxk6M5LpAlMPD8MHiamOt-zIorz-IxHoHmjQb7PBIEI499PqiPT2ft8F1eIeNfYnOrAKT1mKB5kTNOjbfo9Hq4uOJcMAdAg3a0ma_COWMJNnmVSDTE2fYJixGBzaIPgZ82S8ut8O-0YRKSVpb-YYyr9OzWk7qzmLqcoOYNkCnkEiWcFBBg5QUogT0be-rGqCmcnX6v-erV9GUeU3zqaP"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 8</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Bộ Phụ Kiện Quà Tặng</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Set phụ kiện minh họa đóng gói gọn gàng.</p>
+<span class="font-body-sm text-primary font-bold">220.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Bộ Phụ Kiện Quà Tặng - 220.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="accessories" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa đồ ngủ và phụ kiện trên nền satin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPmNVlLdy__sZ4nktv_Mdnuxk6M5LpAlMPD8MHiamOt-zIorz-IxHoHmjQb7PBIEI499PqiPT2ft8F1eIeNfYnOrAKT1mKB5kTNOjbfo9Hq4uOJcMAdAg3a0ma_COWMJNnmVSDTE2fYJixGBzaIPgZ82S8ut8O-0YRKSVpb-YYyr9OzWk7qzmLqcoOYNkCnkEiWcFBBg5QUogT0be-rGqCmcnX6v-erV9GUeU3zqaP"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 9</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Váy Ngủ Midnight</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Kiểu dáng hiện đại, chất liệu nhẹ.</p>
+<span class="font-body-sm text-primary font-bold">420.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Váy Ngủ Midnight - 420.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
+<article data-product-category="accessories" class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md min-w-0">
+<div class="relative w-full h-32 bg-surface-variant">
+<img loading="lazy" class="w-full h-full object-cover" alt="Hình minh họa đồ ngủ và phụ kiện trên nền satin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPmNVlLdy__sZ4nktv_Mdnuxk6M5LpAlMPD8MHiamOt-zIorz-IxHoHmjQb7PBIEI499PqiPT2ft8F1eIeNfYnOrAKT1mKB5kTNOjbfo9Hq4uOJcMAdAg3a0ma_COWMJNnmVSDTE2fYJixGBzaIPgZ82S8ut8O-0YRKSVpb-YYyr9OzWk7qzmLqcoOYNkCnkEiWcFBBg5QUogT0be-rGqCmcnX6v-erV9GUeU3zqaP"/>
+<span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-surface/85 text-primary font-label-sm text-[9px] font-bold">MINH HỌA 10</span>
+</div>
+<div class="p-2.5 flex flex-col gap-1.5 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface text-[13px] leading-snug min-h-[2.5rem]">Túi Đựng Phụ Kiện Kín Đáo</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 min-h-[2.25rem]">Túi nhỏ gọn để bảo quản vật dụng cá nhân.</p>
+<span class="font-body-sm text-primary font-bold">110.000đ</span>
+<button type="button" class="w-full h-9 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 transition-opacity" onclick="document.getElementById('quick-order-product').value="Túi Đựng Phụ Kiện Kín Đáo - 110.000đ"; document.getElementById('order-form-anchor').scrollIntoView({behavior:'smooth'});">Đặt hàng</button>
+</div>
+</article>
 </div>
 </section>
-<!-- Confidential Order Form Section (Smooth conversion, High Discretion) -->
 <section class="flex flex-col rounded-xl bg-surface-container-high p-space-md shadow-xl relative overflow-hidden" id="order-form-anchor">
 <div class="absolute -right-8 -bottom-8 w-36 h-36 rounded-full bg-primary/10 blur-xl pointer-events-none"></div>
 <div class="flex items-center gap-2 mb-1">
