@@ -58,7 +58,7 @@ function doPost(e) {
 }
 
 function clean_(value, maxLength) {
-  return String(value || "").replace(/[\\u0000-\\u001F\\u007F]/g, " ").trim().slice(0, maxLength);
+  return String(value || "").replace(/[\u0000-\u001F\u007F]/g, " ").trim().slice(0, maxLength);
 }
 
 function response_(success, message) {
@@ -67,7 +67,7 @@ function response_(success, message) {
     success: success,
     message: message
   });
-  const safePayload = payload.replace(/</g, "\\u003c");
+  const safePayload = payload.replace(/</g, "\u003c");
   const html = "<!doctype html><html><head><meta charset='utf-8'></head><body>" +
     "<script>window.top.postMessage(" + safePayload + ", '*');</script>" +
     "</body></html>";
