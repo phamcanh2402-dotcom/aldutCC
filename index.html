@@ -466,7 +466,7 @@
       let visibleCount = 0;
 
       productCards.forEach((card) => {
-        const categories = (card.dataset.productCategory || '').split(/\\s+/);
+        const categories = (card.dataset.productCategory || '').split(/\s+/);
         const visible = category === 'all' || categories.includes(category);
         card.style.display = visible ? '' : 'none';
         if (visible) visibleCount += 1;
